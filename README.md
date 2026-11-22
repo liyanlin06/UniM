@@ -174,10 +174,11 @@ UniM/
 If you find UniM useful in your research, please consider citing:
 
 ```bibtex
-@article{li2026unim,
+@inproceedings{li2026unim,
   title={UniM: A Unified Any-to-Any Interleaved Multimodal Benchmark},
   author={Li, Yanlin and Guo, Minghui and Zhang, Kaiwen and Zhang, Shize and Zhao, Yiran and Li, Haodong and Zhou, Congyue and Zheng, Weijie and Yan, Yushen and Wu, Shengqiong and Ji, Wei and Cui, Lei and Wei, Furu and Fei, Hao and Lee, Mong-Li and Hsu, Wynne},
-  journal={arXiv preprint arXiv:2603.05075},
+  booktitle={Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+  pages={15902--15911},
   year={2026}
 }
 ```
